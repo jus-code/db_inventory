@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2 class="logo">INVENTORY SYSTEM</h2>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="inventory.html">Inventory List</a>
+            <a href="transactions.html">Transactions</a>
+            <a href="logs.html">System Logs</a>
+            <a href="about.html">About ACID</a>
+            <a class="active" href="settings.html">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <h1>Settings</h1>
+        <p class="subtitle">System preferences & configurations</p>
+
+        <section class="box">
+            <h2>Appearance</h2>
+            <label>
+                <input type="checkbox" id="darkModeToggle"> Dark Mode
+            </label>
+
+            <h2>Data</h2>
+            <button class="btn btn-primary" id="clearLogsBtn">Clear Logs</button>
+            <button class="btn btn-primary" id="resetInventoryBtn">Reset Inventory</button>
+        </section>
+    </main>
+
+</div>
+
+<!-- <script src="app.js"></script>-->
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">INVENTORY SYSTEM</h2>
+
+        <nav>
+            <a href="index.html" class="active">Dashboard</a>
+            <a href="inventory.html">Inventory List</a>
+            <a href="transactions.html">Transactions</a>
+            <a href="logs.html">System Logs</a>
+            <a href="about.html">About ACID</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+        <h1>Dashboard</h1>
+        <p class="subtitle">Overview of inventory and recent activity</p>
+
+        <!-- Cards -->
+        <div class="cards">
+            <div class="card">
+                <h3>Total Distinct Items</h3>
+                <p class="number">3</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Quantity</h3>
+                <p class="number">155</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Reserved</h3>
+                <p class="number">0</p>
+            </div>
+        </div>
+
+        <!-- Activity -->
+        <section class="box">
+            <h2>Recent Activity</h2>
+            <p>No activity yet</p>
+        </section>
+
+        <footer>
+            Built for Database Management to demonstrate ACID properties  
+            (Atomicity, Consistency, Isolation, Durability)
+        </footer>
+
+    </main>
+</div>
+
+<!-- <script src="app.js"></script>-->
+</body>
+</html>

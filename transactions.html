@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transactions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+          <h2 class="logo">INVENTORY SYSTEM</h2>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="inventory.html">Inventory List</a>
+            <a class="active" href="transactions.html">Transactions</a>
+            <a href="logs.html">System Logs</a>
+            <a href="about.html">About ACID</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <h1>Transactions</h1>
+        <p class="subtitle">Experiment with ACID properties in real-time</p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Atomicity</h3>
+                <p>All-or-nothing transaction execution.</p>
+                <button class="btn btn-primary" id="atomicBtn">Run Test</button>
+            </div>
+
+            <div class="card">
+                <h3>Consistency</h3>
+                <p>Keeps the system valid and stable.</p>
+                <button class="btn btn-primary" id="consistencyBtn">Verify</button>
+            </div>
+
+            <div class="card">
+                <h3>Isolation</h3>
+                <p>Prevents cross-transaction interference.</p>
+                <button class="btn btn-primary" id="isolationBtn">Simulate</button>
+            </div>
+
+            <div class="card">
+                <h3>Durability</h3>
+                <p>Ensures saved data survives failures.</p>
+                <button class="btn btn-primary" id="durabilityBtn">Test Durability</button>
+            </div>
+        </div>
+
+        <section class="box">
+            <h2>Output Log</h2>
+            <pre id="txnConsole" class="console">No operations yet...</pre>
+        </section>
+
+    </main>
+
+</div>
+
+<!-- <script src="app.js"></script>-->
+</body>
+</html>

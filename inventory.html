@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2 class="logo">INVENTORY SYSTEM</h2>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a class="active" href="inventory.html">Inventory List</a>
+            <a href="transactions.html">Transactions</a>
+            <a href="logs.html">System Logs</a>
+            <a href="about.html">About ACID</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <h1>Inventory List</h1>
+        <p class="subtitle">View and manage all stored items</p>
+
+        <!-- Search + Filter + Add Product -->
+        <div class="search-container">
+            <input type="text" class="search" id="searchInput" placeholder="Search by Item ID or Name...">
+            <button class="search-btn" id="searchBtn">Search</button>
+        </div>
+
+        <div class="filter-row">
+            <label class="filter-label">Filter:
+                <select id="statusFilter" class="filter-select">
+                    <option value="all">All</option>
+                    <option value="available">Available</option>
+                    <option value="low">Low Stock</option>
+                    <option value="out">Out of Stock</option>
+                </select>
+            </label>
+            <form id="addProductForm" class="add-product-form">
+                <input id="addSku" class="add-input" placeholder="SKU" />
+                <input id="addName" class="add-input" placeholder="Name" />
+                <input id="addQty" class="add-qty" type="number" min="0" placeholder="Qty" />
+                <button type="button" class="btn btn-primary" id="addProductBtn">Add Product</button>
+            </form>
+        </div>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Item ID</th>
+                    <th>Name</th>
+                    <th>Quantity</th>
+                    <th>Reserved</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="invBody">
+                <!-- Inventory rows rendered by app.js -->
+            </tbody>
+        </table>
+
+    </main>
+
+</div>
+
+<!-- <script src="app.js"></script>-->
+</body>
+</html>

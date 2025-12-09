@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Logs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2 class="logo">INVENTORY SYSTEM</h2>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="inventory.html">Inventory List</a>
+            <a href="transactions.html">Transactions</a>
+            <a class="active" href="logs.html">System Logs</a>
+            <a href="about.html">About ACID</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <h1>System Logs</h1>
+        <p class="subtitle">Recorded actions, errors, and transactions</p>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>Operation</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2025-01-01 12:01</td>
+                    <td>Inventory Loaded</td>
+                    <td>Success</td>
+                </tr>
+
+                <tr>
+                    <td>2025-01-01 12:03</td>
+                    <td>Atomicity Test Run</td>
+                    <td>Success</td>
+                </tr>
+
+                <tr>
+                    <td>2025-01-01 12:05</td>
+                    <td>Isolation Simulation</td>
+                    <td>Success</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </main>
+
+</div>
+
+<!-- <script src="app.js"></script>-->
+</body>
+</html>
